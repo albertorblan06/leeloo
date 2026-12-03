@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>leeloo — RSVP pocket reader · by loudop</title>
+<link rel="stylesheet" href="deck.css">
+<script>if (location.search.includes('print')) document.documentElement.classList.add('print');</script>
+</head>
+<body>
+<div id="stage">
+
+<!-- 1 · Portada -->
+<section class="slide dark" id="s1">
+  <div class="head rise">
+    <div class="eyebrow">Diseño de Sistemas Empotrados · Universidad Rey Juan Carlos</div>
+  </div>
+  <div class="cols" style="align-items:center;gap:72px">
+    <div class="col" style="gap:28px;flex:1.1">
+      <h1 class="rise" style="--d:.15s;font-size:176px">leeloo</h1>
+      <div class="lead rise" style="--d:.3s;font-size:52px;color:var(--on-dark)">RSVP pocket reader <span style="color:var(--on-dark-muted)">· by loudop</span></div>
+    </div>
+    <div class="rsvp-box pop" style="--d:.5s;flex:1;font-size:1px"><div class="rsvp" style="font-size:88px" data-text="Leer sin mover los ojos. Una palabra cada vez." data-wpm="160" data-still="2"></div></div>
+  </div>
+  <div class="txt rise" style="--d:.7s;color:var(--on-dark-muted);position:relative;z-index:3">Rubén Rodríguez Fernández · Cheng Zhou · Alberto Rodríguez Blanco</div>
+</section>
+
+<!-- 2 · El problema -->
+<section class="slide" id="s2">
+  <div class="head rise">
+    <div class="eyebrow">El problema</div>
+    <h2>Casi 3 de cada 10 jóvenes dicen que no consiguen concentrarse al leer</h2>
+  </div>
+  <div class="cols">
+    <div class="col grow-l">
+      <div class="small rise" style="--d:.2s">¿Qué obstáculos encuentras al leer? (% de jóvenes, respuesta múltiple)</div>
+      <div class="hrows">
+        <div class="hrow rise" style="--d:.3s"><span>Falta de tiempo</span><div class="htrack"><div class="hbar grow" style="--d:.4s;width:43.55%"></div></div><span class="hval">43,6 %</span></div>
+        <div class="hrow rise" style="--d:.45s"><span><b>No me concentro</b></span><div class="htrack"><div class="hbar hl grow" style="--d:.55s;width:29.42%"></div></div><span class="hval focus-t">29,4 %</span></div>
+        <div class="hrow rise" style="--d:.6s"><span>Me aburre</span><div class="htrack"><div class="hbar grow" style="--d:.7s;width:18.67%"></div></div><span class="hval">18,7 %</span></div>
+        <div class="hrow rise" style="--d:.75s"><span>No comprendo lo que leo</span><div class="htrack"><div class="hbar grow" style="--d:.85s;width:13.52%"></div></div><span class="hval">13,5 %</span></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card hl pop" style="--d:.9s;flex:1;justify-content:center">
+        <div class="num xl focus-t">49 %</div>
+        <div class="txt">de las respuestas libres sobre «qué dificulta leer más» señalan a <b>internet y las redes sociales</b>.</div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Fuente: OEI, «Prácticas y percepciones de lectura en adolescentes y jóvenes», estudio exploratorio 2025. n = 2.774 personas de 10 a 22 años de Iberoamérica (381 de España). Barras: no todas las opciones se muestran.</div>
+</section>
+
+<!-- 3 · Qué es RSVP -->
+<section class="slide amber" id="s3">
+  <div class="head rise">
+    <div class="eyebrow">La idea</div>
+    <h2>Una palabra cada vez, siempre en el mismo sitio</h2>
+  </div>
+  <div class="cols">
+    <div class="col grow-l">
+      <div class="rsvp-box pop" style="--d:.2s">
+        <div class="rsvp" data-text="Tus ojos se quedan quietos. Las palabras llegan una a una, justo donde miras, y el cerebro hace el resto." data-wpm="300" data-still="5"></div>
+        <div class="ppm"><span>RSVP · lectura serial rápida</span><span>300 ppm</span></div>
+      </div>
+      <div class="txt rise" style="--d:.5s">La letra roja es el punto de reconocimiento de la palabra: el ojo ya está donde tiene que estar.</div>
+    </div>
+    <div class="col">
+      <div class="card rise" style="--d:.45s"><h3>Sin saltos</h3><div class="txt">El texto llega a la vista; la vista no tiene que ir a buscar el texto.</div></div>
+      <div class="card hl rise" style="--d:.6s"><div class="num focus-t">10–15 %</div><div class="txt">de los movimientos oculares al leer en una página son regresiones. En RSVP no hay saltos ni vueltas atrás.</div></div>
+    </div>
+  </div>
+  <div class="src">Fuente (cifra de regresiones): Rayner (1998), «Eye movements in reading and information processing: 20 years of research», Psychological Bulletin 124(3).</div>
+</section>
+
+<!-- 5 · Jóvenes -->
+<section class="slide amber" id="s5">
+  <div class="head rise">
+    <div class="eyebrow">Jóvenes de 18 a 29 años</div>
+    <h2>Más rápido, con la misma comprensión</h2>
+  </div>
+  <div class="tb" style="position:relative;z-index:3">
+    <div class="tb-g rise" style="--d:.2s"><div class="tb-t">Velocidad sin perder comprensión <span class="small">n = 209 universitarios · Di Nocera et al. (2018)</span></div>
+      <div class="tb-r"><span>Lectura normal</span><div class="tb-b" style="--w:41%">226 ppm</div></div>
+      <div class="tb-r"><span>RSVP</span><div class="tb-b f grow" style="--w:65%;--d:.5s">350 ppm <b>+55 %</b></div></div></div>
+    <div class="tb-g rise" style="--d:.5s"><div class="tb-t">Tiempo para un artículo de 1.337 palabras <span class="small">n = 120 hispanohablantes · Ricciardi (2018)</span></div>
+      <div class="tb-r"><span>Lectura libre</span><div class="tb-b" style="--w:65%">8 min</div></div>
+      <div class="tb-r"><span>RSVP</span><div class="tb-b f grow" style="--w:57%;--d:.8s">7 min</div></div></div>
+    <div class="tb-g rise" style="--d:.8s"><div class="tb-t">En la pantalla de un reloj <span class="small">n = 20 universitarios · Gannon et al. (2016)</span></div>
+      <div class="tb-r"><span>Texto</span><div class="tb-b" style="--w:53%">180 ppm</div></div>
+      <div class="tb-r"><span>RSVP</span><div class="tb-b f grow" style="--w:65%;--d:1.1s">219 ppm <b>+22 %</b></div></div></div>
+  </div>
+  <div class="src">En los tres estudios la comprensión fue equivalente. Por encima de ≈ 350 ppm baja (Di Nocera et al.): por eso leeloo deja elegir de 100 a 800 ppm.</div>
+</section>
+
+<!-- 6 · El límite no es el ojo -->
+<section class="slide dark" id="s6">
+  <div class="head rise">
+    <div class="eyebrow">El límite</div>
+    <h2>Sin mover los ojos, el techo de velocidad desaparece</h2>
+  </div>
+  <div class="cols">
+    <div class="card pop" style="--d:.25s;flex:1.2;justify-content:center">
+      <div class="num xl" style="color:var(--focus-dark)">1.652 ppm</div>
+      <div class="txt">6 de 13 lectores llegaron al máximo medido con al menos un 75 % de aciertos en comprensión (lectura silenciosa).</div>
+    </div>
+    <div class="card pop" style="--d:.5s;flex:1;justify-content:center">
+      <div class="num xl">×3,9</div>
+      <div class="txt">1.171 ppm en RSVP frente a 303 ppm en página, leyendo en voz alta.</div>
+    </div>
+  </div>
+  <div class="small rise" style="--d:.9s;position:relative;z-index:3">Un techo fisiológico, no un objetivo: leeloo llega a 800 ppm.</div>
+  <div class="src">Fuente: Rubin &amp; Turano (1992), «Reading without saccadic eye movements», Vision Research 32(5), 895–902. 13 adultos con visión normal; los autores concluyen que programar y ejecutar sacadas limita la velocidad de lectura convencional.</div>
+</section>
+
+<!-- 7 · Presentamos leeloo (3D cerrado) -->
+<section class="slide amber" id="s7">
+  <div class="vwrap" data-viewer="closed"><div class="fallback">Vista 3D no disponible en este navegador</div></div>
+  <div class="head rise" style="margin-top:auto;margin-bottom:auto;max-width:760px;gap:28px">
+    <div class="eyebrow">Presentamos</div>
+    <h1 style="color:var(--ink);font-size:150px">leeloo</h1>
+    <div class="lead" style="color:var(--ink)">Un lector de bolsillo con pantalla OLED, tres botones y una sola tarea: leer.</div>
+    <div class="chips"><span class="chip">ESP32-S3</span><span class="chip">OLED 1,3″</span><span class="chip">18650</span><span class="chip">USB-C</span></div>
+    <div class="small">73,4 × 100,35 × 40 mm</div>
+  </div>
+</section>
+
+<!-- 8 · Recorrido de funciones sobre el modelo 3D -->
+<section class="slide amber" id="s8" data-steps="9">
+  <div class="vwrap" data-viewer="tour"><div class="fallback">Vista 3D no disponible en este navegador</div></div>
+  <div class="head rise"><div class="eyebrow">Qué hace</div><h2>Qué puedes hacer con leeloo</h2></div>
+  <div class="tour">
+    <div class="cap" data-at="0"><h3>Una pantalla, tres botones</h3><p>Pulsa → y recorremos, sobre el propio dispositivo, lo que puedes hacer con él.</p></div>
+    <div class="cap" data-at="1"><div class="idx">1</div><h3>Sube un PDF desde el móvil</h3><p>leeloo crea su Wi-Fi «Leeloo» con un PIN. El móvil convierte el PDF en texto y lo envía.</p></div>
+    <div class="cap" data-at="2"><div class="idx">2</div><h3>Tu biblioteca, con tu progreso</h3><p>Hasta 20 libros. El balancín elige y cada libro recuerda dónde lo dejaste.</p></div>
+    <div class="cap" data-at="3"><div class="idx">3</div><h3>Lee sin mover los ojos</h3><p>Una palabra cada vez, siempre en el mismo sitio, con la letra focal marcada.</p></div>
+    <div class="cap" data-at="4"><div class="idx">4</div><h3>Tu ritmo, de 100 a 800 ppm</h3><p>Arriba y abajo cambian la velocidad. Pasos de 5, 10, 25, 50 o 100 ppm; por defecto, 300.</p></div>
+    <div class="cap" data-at="5"><div class="idx">5</div><h3>Pausa y salta por frases</h3><p>SELECT pausa. En pausa, arriba y abajo saltan una frase atrás o adelante.</p></div>
+    <div class="cap" data-at="6"><div class="idx">6</div><h3>Graba una clase</h3><p>Micrófono I²S integrado: notas de 5 s a 10 min, en WAV de 16 kHz.</p></div>
+    <div class="cap" data-at="7"><div class="idx">7</div><h3>Transcribe y resume</h3><p>El móvil descarga la nota, la transcribe y la resume con IA, con tu propia clave.</p></div>
+    <div class="cap" data-at="8"><div class="idx">8</div><h3>Brillo y reposo profundo</h3><p>Brillo del 10 al 100 %. Tras un rato quieto, reposo profundo; SELECT lo despierta.</p></div>
+    <div class="cap" data-at="9"><div class="idx">9</div><h3>Carga por USB-C</h3><p>Una celda 18650 con cargador TP4056. Autonomía estimada de unas 16 h de lectura, sin medir aún.</p></div>
+    <ol class="rail">
+      <li class="st" data-step="1" data-at="1">Subir un PDF</li><li class="st" data-step="2" data-at="2">Biblioteca</li><li class="st" data-step="3" data-at="3">Leer</li>
+      <li class="st" data-step="4" data-at="4">Ritmo</li><li class="st" data-step="5" data-at="5">Pausa y frases</li><li class="st" data-step="6" data-at="6">Grabar</li>
+      <li class="st" data-step="7" data-at="7">Transcribir y resumir</li><li class="st" data-step="8" data-at="8">Brillo y reposo</li><li class="st" data-step="9" data-at="9">USB-C</li>
+    </ol>
+    <div class="phone" data-at="1 7">
+      <div class="ph-notch"></div>
+      <div class="ph-scr" data-at="1">
+        <div class="ph-row"><span>Wi-Fi</span><b>Leeloo</b></div><div class="ph-row"><span>PIN</span><b>••••</b></div>
+        <div class="ph-file"><i>PDF</i> libro.pdf</div><div class="ph-note">pdf.js → texto</div>
+        <div class="ph-text">Lee sin mover los ojos. Una palabra cada vez…</div><div class="ph-bar"><i></i></div><div class="ph-note">Enviando a leeloo</div>
+      </div>
+      <div class="ph-scr" data-at="7">
+        <div class="ph-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="ph-note">Transcripción</div><div class="ph-text ph-t1">Hoy vemos cómo funcionan las colas entre tareas…</div>
+        <div class="ph-note">Resumen</div><div class="ph-sum ph-t2"><b></b><b></b><b></b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · Baja dopamina -->
+<section class="slide" id="s9">
+  <div class="head rise"><div class="eyebrow">Diseño</div><h2>Un dispositivo de baja dopamina</h2></div>
+  <div class="three" style="flex:1;position:relative;z-index:3">
+    <div class="card rise" style="--d:.2s;justify-content:center"><h3>Sin notificaciones</h3><div class="txt">No hay apps, ni avisos, ni nada que compita con el texto.</div></div>
+    <div class="card rise" style="--d:.4s;justify-content:center"><h3>Sin scroll infinito</h3><div class="txt">Tú eliges el libro y el ritmo. Termina cuando termina el capítulo.</div></div>
+    <div class="card hl rise" style="--d:.6s;justify-content:center"><h3>Un solo bit por píxel</h3><div class="txt">Pantalla monocromática: blanco sobre negro, sin colores que reclamen atención.</div></div>
+  </div>
+</section>
+
+<!-- 10 · Vista explosionada -->
+<section class="slide amber" id="s10" data-steps="10">
+  <div class="vwrap" data-viewer="explode">
+    <div class="fallback">Vista 3D no disponible en este navegador</div>
+    <svg class="leaders" viewBox="0 0 1920 1080">
+      <g data-anchor="oled" data-step="3"><path pathLength="1"/><circle/></g>
+      <g data-anchor="sw" data-step="4"><path pathLength="1"/><circle/></g>
+      <g data-anchor="board" data-step="5"><path pathLength="1"/><circle/></g>
+      <g data-anchor="esp" data-step="6"><path pathLength="1"/><circle/></g>
+      <g data-anchor="mic" data-step="7"><path pathLength="1"/><circle/></g>
+      <g data-anchor="cell" data-step="8"><path pathLength="1"/><circle/></g>
+      <g data-anchor="boost" data-step="9"><path pathLength="1"/><circle/></g>
+      <g data-anchor="tp" data-step="10"><path pathLength="1"/><circle/></g>
+    </svg>
+    <div class="lab st" data-anchor="oled" data-step="3" data-edge="r" style="left:96px;top:480px"><h3>Pantalla OLED 1,3″</h3><p>128×64, SH1106, por I²C</p></div>
+    <div class="lab st" data-anchor="sw" data-step="4" data-edge="r" style="left:96px;top:290px"><h3>Pulsadores y balancín</h3><p>2 de 12×12 y 1 de 6×6, con tres capuchones impresos</p></div>
+    <div class="lab st" data-anchor="board" data-step="5" data-edge="r" style="left:96px;top:690px"><h3>Perfboard 50×70</h3><p>Une todo con cabezales hembra</p></div>
+    <div class="lab st" data-anchor="esp" data-step="6" data-edge="t" style="left:900px;top:228px"><h3>ESP32-S3 DevKitC</h3><p>N16R8: 16 MB flash, 8 MB PSRAM</p></div>
+    <div class="lab st" data-anchor="mic" data-step="7" data-edge="b" style="left:790px;top:900px"><h3>Micrófono INMP441</h3><p>MEMS digital I²S, bajo el ESP32</p></div>
+    <div class="lab st" data-anchor="cell" data-step="8" data-edge="l" style="left:1444px;top:290px"><h3>Celda 18650</h3><p>Tumbada junto al ESP32</p></div>
+    <div class="lab st" data-anchor="boost" data-step="9" data-edge="b" style="left:1210px;top:900px"><h3>Booster SX1308</h3><p>De ≈ 4,1 V a 5,02 V para el ESP32</p></div>
+    <div class="lab st" data-anchor="tp" data-step="10" data-edge="l" style="left:1444px;top:560px"><h3>Cargador TP4056</h3><p>USB-C, con protección de la celda</p></div>
+  </div>
+  <div class="head rise" style="position:relative;z-index:3"><div class="eyebrow">Hardware</div><h2>Por dentro de leeloo</h2></div>
+</section>
+
+<!-- 11 · Arquitectura -->
+<section class="slide" id="s11">
+  <div class="head rise"><div class="eyebrow">Arquitectura</div><h2>Cuatro bloques de energía y tres de señal</h2></div>
+  <div style="display:flex;flex-direction:column;gap:36px;flex:1;position:relative;z-index:3;justify-content:center">
+    <div class="small rise">Energía</div>
+    <div class="flow">
+      <div class="card st" data-step="1"><h3>Celda 18650</h3><div class="txt">3,7 V nominal</div></div>
+      <div class="arrow st" data-step="1"><svg viewBox="0 0 44 44"><path d="M6 22h30M26 11l11 11-11 11"/></svg></div>
+      <div class="card st" data-step="1"><h3>TP4056</h3><div class="txt">Carga USB-C y protege</div></div>
+      <div class="arrow st" data-step="2"><svg viewBox="0 0 44 44"><path d="M6 22h30M26 11l11 11-11 11"/></svg></div>
+      <div class="card hl st" data-step="2"><h3>SX1308</h3><div class="txt">Sube a 5,02 V</div></div>
+      <div class="arrow st" data-step="2"><svg viewBox="0 0 44 44"><path d="M6 22h30M26 11l11 11-11 11"/></svg></div>
+      <div class="card st" data-step="2"><h3>ESP32-S3</h3><div class="txt">Regulador interno a 3,3 V</div></div>
+    </div>
+    <div class="small rise" style="--d:.2s">Señales desde el ESP32-S3</div>
+    <div class="three">
+      <div class="card st" data-step="3"><h3>OLED</h3><div class="txt">I²C: SDA GPIO8, SCL GPIO10</div></div>
+      <div class="card st" data-step="3"><h3>Botones</h3><div class="txt">UP GPIO5, DOWN GPIO4, SELECT GPIO6 (despierta del reposo)</div></div>
+      <div class="card st" data-step="3"><h3>Micrófono</h3><div class="txt">I²S: GPIO15, 16 y 17</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · Software: capas -->
+<section class="slide" id="s12" data-steps="3">
+  <div class="head rise"><div class="eyebrow">Software</div><h2>Lo que se prueba, separado del hardware</h2></div>
+  <div class="layers">
+    <div class="layer st" data-step="1"><div class="lt"><h3>Lógica pura</h3><span>lib/ · sin Arduino ni FreeRTOS · se prueba en el PC</span></div>
+      <div class="chips"><span class="chip">lector RSVP</span><span class="chip">texto y sílabas</span><span class="chip">menú</span><span class="chip">ajustes</span><span class="chip">grabadora</span><span class="chip">subida de libros</span><span class="chip">servicios</span></div></div>
+    <div class="layer join st" data-step="2"><svg viewBox="0 0 60 60"><path d="M30 6v48M16 20l14-14 14 14M16 40l14 14 14-14"/></svg><span>Interfaces (<code>ports.h</code>): reloj, almacenamiento, pantalla…</span></div>
+    <div class="layer hw st" data-step="2"><div class="lt"><h3>Adaptadores</h3><span>src/ · lo único que conoce la placa</span></div>
+      <div class="chips"><span class="chip">OLED SH1106 · I²C</span><span class="chip">LittleFS</span><span class="chip">micrófono · I²S</span><span class="chip">Wi-Fi y HTTP</span><span class="chip">botones · ISR</span><span class="chip">reposo profundo</span></div></div>
+    <div class="layer note st" data-step="3"><h3>Sobre FreeRTOS</h3><span>Seis tareas fijadas a un núcleo reparten el trabajo. Cambiar de placa significa reescribir solo <code>src/</code>.</span></div>
+  </div>
+</section>
+
+<!-- 13 · Software: dos núcleos (chip 3D) -->
+<section class="slide amber" id="s13" data-steps="4">
+  <div class="vwrap" data-viewer="chip"><div class="fallback">Vista 3D no disponible en este navegador</div></div>
+  <div class="head rise"><div class="eyebrow">Software · hilos</div><h2>Dos núcleos, un reparto</h2></div>
+  <div class="tour">
+    <div class="cap" data-at="0"><h3>ESP32-S3: dos núcleos</h3><p>El software es un conjunto de tareas FreeRTOS. Cada una está fijada a un núcleo.</p></div>
+    <div class="cap" data-at="1"><h3>Núcleo 0: radio y red</h3><p>Núcleo 1: la aplicación. Cada núcleo tiene su propio trabajo.</p></div>
+    <div class="cap" data-at="2"><h3>Núcleo 1: cinco tareas</h3><p>Cuanto más alto el bloque, más prioridad: <b>rsvp</b> (5) manda sobre input (4), ui (3), display (2) y recording (2).</p></div>
+    <div class="cap" data-at="3"><h3>Núcleo 0: net, HTTP y Wi-Fi</h3><p>La red tiene su propio núcleo: subir un libro no compite con el reloj que marca cada palabra. Los mensajes cruzan por colas.</p></div>
+    <div class="cap" data-at="4"><h3>Un dueño por recurso</h3><ul class="legend"><li><i style="background:#4a7fd1"></i><b>display</b> es la única tarea que toca el I²C y la OLED</li><li><i style="background:#e0a030"></i><b>net</b> gestiona la Wi-Fi</li><li><i style="background:#3fa66b"></i><b>recording</b> posee el I²S</li></ul><p>Vigilante (watchdog) de 10 s sobre todas las tareas.</p></div>
+  </div>
+</section>
+
+<!-- 14 · Software: un pulso de punta a punta -->
+<section class="slide" id="s14" data-steps="7">
+  <div class="head rise"><div class="eyebrow">Software · mensajes</div><h2>Una pulsación, de punta a punta</h2></div>
+  <div class="fx" data-flow="pulse"></div>
+  <div class="small st" data-step="5" style="position:relative;z-index:3">Estado compartido protegido por un mutex: solo <b>display</b> lo lee y solo él habla con la pantalla.</div>
+</section>
+
+<!-- 15 · Software: PDF a pantalla -->
+<section class="slide amber" id="s15" data-steps="7">
+  <div class="head rise"><div class="eyebrow">Software · libros</div><h2>De un PDF a la pantalla</h2></div>
+  <div class="fx" data-flow="pdf"></div>
+  <div class="small st" data-step="5" style="position:relative;z-index:3">El libro se escribe primero en un archivo temporal y solo entonces sustituye al anterior.</div>
+</section>
+
+<!-- 16 · Software: voz a resumen -->
+<section class="slide" id="s16" data-steps="7">
+  <div class="head rise"><div class="eyebrow">Software · voz</div><h2>De la voz al resumen</h2></div>
+  <div class="fx" data-flow="voice"></div>
+  <div class="small st" data-step="4" style="position:relative;z-index:3">Usa tu propia clave de Groq (guardada solo en el móvil) y los datos del móvil: la Wi-Fi de leeloo no tiene internet.</div>
+</section>
+
+<!-- 17 · Software: motor RSVP -->
+<section class="slide amber" id="s17" data-steps="5">
+  <div class="head rise"><div class="eyebrow">Software · lectura</div><h2>Cómo decide cuánto dura cada palabra</h2></div>
+  <div class="cols" style="position:relative;z-index:3;align-items:flex-start">
+    <div class="col" style="flex:1;gap:24px">
+      <div class="rsvp-box"><div class="rsvp" data-text="Sin mover los ojos, leer es cuestión de ritmo. Aun así, las palabras importantes respiran." data-wpm="240" data-still="1"></div><div class="rsvp-meta"><span>240 ppm</span></div></div>
+      <div class="txt st" data-step="1">Cada palabra tiene un periodo base: <b>60 000 / ppm</b> ms. A 300 ppm son 200 ms.</div>
+      <div class="chips st" data-step="5"><span class="chip">100–800 ppm</span><span class="chip">pasos de 5, 10, 25, 50 o 100</span><span class="chip">300 por defecto</span></div>
+    </div>
+    <div class="card" style="flex:1.05">
+      <h3>Cuánto se queda en pantalla</h3><div class="small">En porcentaje del periodo base; se toma el mayor, no se suman.</div>
+      <div class="holds">
+        <div class="hold st" data-step="1"><span>palabra normal</span><div><i style="--w:20%"></i></div><b>100 %</b></div>
+        <div class="hold st" data-step="2"><span>más de 8 letras</span><div><i style="--w:25%"></i></div><b>125 %</b></div>
+        <div class="hold st" data-step="3"><span>coma</span><div><i style="--w:40%"></i></div><b>200 %</b></div>
+        <div class="hold st" data-step="4"><span>fin de frase</span><div><i style="--w:60%"></i></div><b>300 %</b></div>
+        <div class="hold st" data-step="5"><span>fin de párrafo</span><div><i style="--w:100%"></i></div><b>500 %</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 · Coste -->
+<section class="slide amber" id="s18">
+  <div class="head rise"><div class="eyebrow">Coste</div><h2>Lo que cuesta construir un leeloo</h2></div>
+  <div class="rise" style="--d:.2s;position:relative;z-index:3">
+    <table>
+      <tr><th>Componente</th><th>Detalle</th><th class="r">Precio</th></tr>
+      <tr><td>Placa ESP32-S3</td><td>DevKitC N16R8</td><td class="r ph">[€__]</td></tr>
+      <tr><td>Pantalla</td><td>OLED 1,3″ 128×64</td><td class="r ph">[€__]</td></tr>
+      <tr><td>Celda</td><td>18650</td><td class="r ph">[€__]</td></tr>
+      <tr><td>Cargador y booster</td><td>TP4056 USB-C + SX1308</td><td class="r ph">[€__]</td></tr>
+      <tr><td>Micrófono</td><td>INMP441</td><td class="r ph">[€__]</td></tr>
+      <tr><td>Pulsadores, perfboard y tornillería</td><td>2 × 12×12, 1 × 6×6, M2 / M2,5</td><td class="r ph">[€__]</td></tr>
+      <tr><td>Carcasa</td><td>Impresión 3D, 4 piezas</td><td class="r ph">[€__]</td></tr>
+      <tr class="tot"><td>Total</td><td></td><td class="r ph">[€__]</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 19 · Problemas de energía -->
+<section class="slide" id="s19" data-steps="6">
+  <div class="head rise"><div class="eyebrow">Problemas · 1 de 2 · energía</div><h2>La batería no arrancaba el ESP32, y un cargador murió</h2></div>
+  <div class="prow">
+    <div class="rowtag st" data-step="1">Booster</div>
+    <div class="card hl st" data-step="1"><span class="pill warn">Intento 1</span><h3>TP4056 directo al pin 5V</h3><div class="num sm focus-t">2,47 V</div><div class="txt">en el pin 3V3: el ESP32 se reiniciaba (brownout).</div></div>
+    <div class="card st" data-step="2"><span class="pill">Descartado</span><h3>LDO a 3,3 V</h3><div class="txt">MCP1700 o HT7333: solo ≈ 250 mA, justos para los picos de Wi-Fi.</div></div>
+    <div class="card st" data-step="3" style="border-color:var(--ink)"><span class="pill">Solución</span><h3>Booster SX1308 a 5,02 V</h3><div class="num sm">3,3 V</div><div class="txt">estables, con un condensador de 100–470 µF.</div></div>
+  </div>
+  <div class="prow">
+    <div class="rowtag st" data-step="4">TP4056</div>
+    <div class="card hl st" data-step="4"><span class="pill warn">Error</span><h3>Polaridad invertida</h3><div class="num sm focus-t">+ ⟷ −</div><div class="txt">La batería se conectó al revés en B+/B−.</div></div>
+    <div class="card st" data-step="5"><h3>Sin protección propia</h3><div class="txt">El TP4056 protege la celda, pero no se protege a sí mismo de una inversión.</div></div>
+    <div class="card st" data-step="6" style="border-color:var(--ink)"><span class="pill">Lección</span><h3>Fusible o PTC</h3><div class="txt">En la línea de la batería y cableado marcado antes de conectar.</div></div>
+  </div>
+</section>
+
+<!-- 20 · Problemas mecánicos -->
+<section class="slide amber" id="s20" data-steps="6">
+  <div class="head rise"><div class="eyebrow">Problemas · 2 de 2 · mecánica</div><h2>Que todo quepa, y que encaje</h2></div>
+  <div class="mech">
+    <div id="plans" class="plans"></div>
+    <div class="grid2 mgrid">
+      <div class="card st" data-step="3"><h3>Posición de la pantalla</h3><div class="num xs">17,3 → 19,3 → 14,8 mm</div><div class="txt">Tres ajustes probando contra el módulo real.</div></div>
+      <div class="card st" data-step="4"><h3>Altura de la OLED</h3><div class="num xs">12,0 → 10,6 mm</div><div class="txt">A 12 mm, los pines solo entraban a medias.</div></div>
+      <div class="card st" data-step="5"><h3>Holgura de los botones</h3><div class="num xs">0,15 → 0,08 mm</div><div class="txt">Por lado: con 0,15 mm bailaban.</div></div>
+      <div class="card hl st" data-step="6"><h3>El mando</h3><div class="num xs">joystick → balancín</div><div class="txt">Dos pulsadores bajo un balancín impreso.</div></div>
+    </div>
+  </div>
+  <div class="small st" data-step="2" style="position:relative;z-index:3">La 18650 queda cerca de la antena del ESP32-S3: hay que medir el alcance Wi-Fi.</div>
+</section>
+
+<!-- 21 · Próximos pasos -->
+<section class="slide" id="s21" data-steps="4">
+  <div class="vwrap" data-viewer="future"><div class="fallback">Vista 3D no disponible en este navegador</div></div>
+  <div class="head rise"><div class="eyebrow">Próximos pasos</div><h2>De prototipo de laboratorio a objeto de bolsillo</h2></div>
+  <div style="position:relative;z-index:3;width:760px;display:flex;flex-direction:column;gap:18px;margin-top:8px">
+    <div class="fcard st" data-step="1"><span class="idx">1</span><div><h3>PCB propia</h3><div class="txt">Una sola placa con ESP32-S3, carga, booster y micrófono, en lugar de módulos sueltos sobre una perfboard.</div></div></div>
+    <div class="fcard st" data-step="2"><span class="idx">2</span><div><h3>Mucho más fino</h3><div class="txt">De una «consola» de 40 mm a algo que entre en un bolsillo (sin cifra aún).</div></div></div>
+    <div class="fcard st" data-step="3"><span class="idx">3</span><div><h3>Portable de verdad</h3><div class="txt">Batería plana, interruptor real y la antena sin estorbos.</div></div></div>
+    <div class="fcard hl st" data-step="4"><span class="idx">4</span><div><h3>Pantalla de más calidad</h3><div class="txt">Más resolución y contraste que la OLED monocroma de 128×64.</div></div></div>
+  </div>
+  <div class="src">Modelo 3D ilustrativo: la PCB y las medidas del dispositivo final son una propuesta, no un diseño cerrado.</div>
+</section>
+
+<!-- 22 · loudop: qué es -->
+<section class="slide dark" id="s22">
+  <div class="head rise" style="flex-direction:row;align-items:center;gap:28px">
+    <img src="assets/loudop-logo.svg" alt="" width="96" height="96" style="border-radius:20px">
+    <div class="eyebrow">Y por eso, loudop</div>
+  </div>
+  <div style="position:relative;z-index:3;flex:1;display:flex;flex-direction:column;justify-content:center;gap:28px">
+    <h1 class="rise" style="--d:.15s;font-size:116px;line-height:1.05">Primero aprendes,<br><span style="color:var(--focus-dark)">luego opinas.</span></h1>
+    <div class="lead rise" style="--d:.4s;color:var(--on-dark)">La nueva red social low dopamine.</div>
+    <div class="txt rise" style="--d:.6s;color:var(--on-dark-muted);max-width:1300px">Una app de microlecciones diarias: una lección corta, unas preguntas y, solo después, la conversación. Sin feed infinito, sin confeti, sin presión.</div>
+    <div class="chips rise" style="--d:.8s"><span class="chip">IA</span><span class="chip">Tecnología</span><span class="chip">Economía</span><span class="chip">Filosofía</span><span class="chip">Historia</span><span class="chip">Ciencia</span><span class="chip">Política</span><span class="chip">Psicología</span></div>
+  </div>
+</section>
+
+<!-- 23 · loudop: cómo funciona -->
+<section class="slide amber" id="s23" data-steps="4">
+  <div class="head rise"><div class="eyebrow">loudop · cómo funciona</div><h2>Leer, comprobar, opinar</h2></div>
+  <div class="flow" style="position:relative;z-index:3;flex:0 0 auto;margin-top:16px">
+    <div class="card st" data-step="1"><div class="idx">1</div><h3>Leer</h3><div class="txt">Una microlección al día sobre un tema, de unos 5–10 minutos.</div></div>
+    <div class="arrow st" data-step="2"><svg viewBox="0 0 44 44"><path d="M6 22h30M26 11l11 11-11 11"/></svg></div>
+    <div class="card st" data-step="2"><div class="idx">2</div><h3>Comprobar</h3><div class="txt">2–3 preguntas cortas. Se corrigen en el servidor.</div></div>
+    <div class="arrow st" data-step="3"><svg viewBox="0 0 44 44"><path d="M6 22h30M26 11l11 11-11 11"/></svg></div>
+    <div class="card hl st" data-step="3"><div class="idx">3</div><h3>Opinar</h3><div class="txt">Se abre el debate del tema: de acuerdo, en desacuerdo o depende, más una frase opcional.</div></div>
+  </div>
+  <div class="lead st" data-step="4" style="position:relative;z-index:3">El quiz es la llave de la conversación.</div>
+  <div class="chips st" data-step="4" style="position:relative;z-index:3"><span class="chip">Sin quiz, no hay debate</span><span class="chip">El día se reinicia a las 04:00</span><span class="chip">Sin seguidores ni likes públicos</span></div>
+  <div class="src">Fuente: documentación de loudop (README y contexto del proyecto).</div>
+</section>
+
+<!-- 23 · Cierre -->
+<section class="slide dark" id="s23">
+  <div class="cols" style="align-items:center;gap:96px">
+    <div class="col" style="gap:32px">
+      <div class="eyebrow rise">leeloo · by loudop</div>
+      <h1 class="rise" style="--d:.15s;font-size:128px">Escanea y entra</h1>
+      <div class="lead rise" style="--d:.3s;color:var(--on-dark)">loudop.app</div>
+      <div class="lead rise" style="--d:.45s">La red social de baja dopamina.</div>
+      <div class="txt rise" style="--d:.7s;color:var(--on-dark-muted);margin-top:40px">Gracias · Rubén Rodríguez Fernández, Cheng Zhou y Alberto Rodríguez Blanco</div>
+    </div>
+    <div class="qr pop" style="--d:.4s" data-qr="https://loudop.app"></div>
+  </div>
+</section>
+
+</div>
+<div id="prog"></div>
+<div id="hint">← → · F pantalla completa</div>
+<script src="vendor/qrcode.js"></script>
+<script type="module" src="deck.js"></script>
+</body>
+</html>
