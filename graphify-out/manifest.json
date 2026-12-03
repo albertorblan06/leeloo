@@ -790,5 +790,107 @@
     "seen": 1795779214.255264,
     "ast_hash": "58a703ed05dc35702134742e88732493",
     "semantic_hash": ""
+  },
+  "presentation/components.js": {
+    "mtime": 1796321411.9163494,
+    "seen": 1796321527.414224,
+    "ast_hash": "3b5465e7ed32de9b1399519f5f86071e",
+    "semantic_hash": ""
+  },
+  "presentation/deck.js": {
+    "mtime": 1796319033.1519005,
+    "seen": 1796320034.150649,
+    "ast_hash": "a93a390b0f4ef410cba5edc53b5d9b68",
+    "semantic_hash": ""
+  },
+  "presentation/export-pdf.sh": {
+    "mtime": 1796318914.6742282,
+    "seen": 1796320034.15065,
+    "ast_hash": "73b9d7353837caf0625dfedda07df6dc",
+    "semantic_hash": ""
+  },
+  "presentation/layout.json": {
+    "mtime": 1796303929.0929537,
+    "seen": 1796305155.838021,
+    "ast_hash": "c8dcff4e75e48482216d7e5dabfe8aa1",
+    "semantic_hash": ""
+  },
+  "presentation/scene.js": {
+    "mtime": 1796321411.917112,
+    "seen": 1796321527.414227,
+    "ast_hash": "afc8b02cbe15af3584b5d38884016ac1",
+    "semantic_hash": ""
+  },
+  "presentation/tools/dump_layout.py": {
+    "mtime": 1796303927.2979774,
+    "seen": 1796305155.838022,
+    "ast_hash": "a3f704a1754bd3b2f6166421f745c63a",
+    "semantic_hash": ""
+  },
+  "presentation/vendor/STLLoader.js": {
+    "mtime": 1796303917.319125,
+    "seen": 1796305155.838023,
+    "ast_hash": "5420e6b70ea29e040c7e8499b42b66bb",
+    "semantic_hash": ""
+  },
+  "presentation/vendor/qrcode.js": {
+    "mtime": 1796303917.3215165,
+    "seen": 1796305155.838023,
+    "ast_hash": "6e6189e2b177b3d014321edad68fd73c",
+    "semantic_hash": ""
+  },
+  "presentation/vendor/three.module.js": {
+    "mtime": 1796303917.315997,
+    "seen": 1796305155.838024,
+    "ast_hash": "5f1c9ae07ce947c750aad0a111020935",
+    "semantic_hash": ""
+  },
+  "presentation/index.html": {
+    "mtime": 1796321487.7146692,
+    "seen": 1796321527.414297,
+    "ast_hash": "8a525f2fe68a2e1af84ad2448391a630",
+    "semantic_hash": ""
+  },
+  "presentation/leeloo-presentacion.pdf": {
+    "mtime": 1796321496.7750301,
+    "seen": 1796321527.4143019,
+    "ast_hash": "9e6fced2e8e18c3df6ef439ecde1aed4",
+    "semantic_hash": ""
+  },
+  "presentation/assets/loudop-logo.svg": {
+    "mtime": 1796303917.3299077,
+    "seen": 1796305155.8380969,
+    "ast_hash": "351c866a1ea24968c1d0d83057ceaa67",
+    "semantic_hash": ""
+  },
+  "boot-animation-4k.mp4": {
+    "mtime": 1796301253.2608476,
+    "seen": 1796305155.8380978,
+    "ast_hash": "19dab5be093a672b4af9316d6797f4bc",
+    "semantic_hash": ""
+  },
+  "presentation/models/back_cover.stl.txt": {
+    "mtime": 1796303917.3248556,
+    "seen": 1796318872.3468192,
+    "ast_hash": "7ff8c548930c8aaa60e71c380f9d01d7",
+    "semantic_hash": ""
+  },
+  "presentation/models/front_shell.stl.txt": {
+    "mtime": 1796303917.3256884,
+    "seen": 1796318872.34682,
+    "ast_hash": "19a5bf4aa8701031b1395cd4a4f88c57",
+    "semantic_hash": ""
+  },
+  "presentation/models/rocker.stl.txt": {
+    "mtime": 1796303917.3265731,
+    "seen": 1796318872.34682,
+    "ast_hash": "c764ba21ca102313c84850509f9ef666",
+    "semantic_hash": ""
+  },
+  "presentation/models/select_cap.stl.txt": {
+    "mtime": 1796303917.327373,
+    "seen": 1796318872.346821,
+    "ast_hash": "b908a79c79a741b9af50f33f94d0d29b",
+    "semantic_hash": ""
   }
 }
